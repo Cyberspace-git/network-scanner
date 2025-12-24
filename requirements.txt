@@ -1,0 +1,10 @@
+# Network Scanner Tool Requirements
+# Note: nmap must be installed separately on your system
+
+# No Python dependencies required for core functionality - uses standard library only
+# Optional dependencies:
+python-docx>=0.8.11  # For generating Word document reports (run generate_report.py)
+
+# If you want to add features like color output, you can use:
+# colorama>=0.4.6  # For colored terminal output on Windows
+
